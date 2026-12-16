@@ -1,10 +1,10 @@
 # Raspberry Pi Face Recognition Door Lock
 
-**English summary:** Documentation-only portfolio of a Raspberry Pi 4 smart door-lock prototype using OpenCV face recognition, PySide6 and GPIO control.
+**English summary:** Portfolio documentation and sanitized source code for a Raspberry Pi 4 smart door-lock prototype using OpenCV face recognition, PySide6 and GPIO control.
 
-Dokümantasyon odaklı bir Raspberry Pi 4 akıllı kapı kilidi prototipi. Sistem, USB kamera ile yüz algılama ve tanıma yapar; doğrulama sonrasında GPIO üzerinden kilit durumunu temsil eden bir çıkışı kontrol eder.
+Bu depo, Raspberry Pi 4 tabanlı akıllı kapı kilidi prototipinin dokümantasyonunu ve temizlenmiş kaynak kodunu içerir. Sistem, USB kamera ile yüz algılama ve tanıma yapar; doğrulama sonrasında GPIO üzerinden kilit durumunu temsil eden bir çıkışı kontrol eder.
 
-> Bu depo portföy amacıyla hazırlanmıştır. Özgün proje kaynak kodu, kullanıcı yüz verileri, yüz gömüleri, ses kayıtları ve kişisel bilgiler paylaşılmamıştır.
+> Bu depo portföy amacıyla hazırlanmıştır. Özgün projenin tam sürümü, kullanıcı yüz verileri, yüz gömüleri, ses kayıtları ve kişisel bilgiler paylaşılmamıştır.
 
 ## Öne çıkan yetenekler
 
@@ -19,7 +19,7 @@ Dokümantasyon odaklı bir Raspberry Pi 4 akıllı kapı kilidi prototipi. Siste
 
 ## Kaynak kod ve kurulum
 
-`face_engine.py` ve `main_gui.py`, projenin temizlenmiş public kaynak kodudur. Model dosyaları, Piper ses modeli, ikonlar ve kullanıcı kayıtları depoya dahil edilmemiştir.
+`face_engine.py` ve `main_gui.py`, projenin yayımlanan temizlenmiş kaynak kodudur. Model dosyaları, Piper ses modeli, ikonlar ve kullanıcı kayıtları depoya dahil edilmemiştir.
 
 1. Raspberry Pi üzerinde Python 3.10+ ortamı oluşturun.
 2. `pip install -r requirements.txt` komutunu çalıştırın ve Raspberry Pi GPIO paketini kurun.
@@ -93,6 +93,6 @@ Bu sonuçlar prototip testlerine aittir; üretim seviyesinde güvenlik veya geli
 - Fiziksel kilit sürücüsü için fail-safe tasarım ve elektriksel izolasyon
 - Kurulum ve bakım adımlarının otomatikleştirilmesi
 
-## Kaynak kullanım notu
+## Lisans
 
-Bu depo kaynak kodu ve proje yaklaşımını portföy incelemesi amacıyla paylaşır. Kodun yeniden kullanılması, dağıtılması veya ticari bir ürüne dahil edilmesi için yazardan ayrıca izin alınmalıdır.
+Bu depoda yayımlanan projeye ait kaynak kod GNU Genel Kamu Lisansı v3.0 (GPL-3.0) koşullarıyla lisanslanmıştır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın. Üçüncü taraf bileşenler kendi lisanslarına tabidir.
